@@ -1,0 +1,7 @@
+gap_pct
+gap_abs_pct
+gap_slope_pct
+fast_slope_5
+fast_slope_pct
+fast_slope_3
+price_vs_slow_pct
